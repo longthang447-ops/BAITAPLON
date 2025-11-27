@@ -1,0 +1,143 @@
+body {
+  background-image: url('https://i.imgur.com/J7k8bG4.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  color: #333;
+  background: #f9f9f9;
+}
+
+header {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  text-decoration: underline;
+}
+
+.hero {
+  background-image: url('https://i.imgur.com/J7k8bG4.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-content {
+  background-color: #4CAF50;
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #FF9800;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover { background: #e68900; }
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.tour-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tour-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 280px;
+  padding: 15px;
+}
+
+.tour-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.booking form, .contact-form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+input, select, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.review-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.review {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  font-style: italic;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+footer {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.logo-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
