@@ -1,11 +1,11 @@
 body {
-  background-image: url('https://i.imgur.com/J7k8bG4.jpg');
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
   font-family: "Segoe UI", sans-serif;
   margin: 0;
   color: #333;
+  background-color: white;
 }
 header {
   background: #4CAF50;
