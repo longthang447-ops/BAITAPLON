@@ -1,7 +1,4 @@
 body {
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
   font-family: "Segoe UI", sans-serif;
   margin: 0;
   color: #333;
@@ -9,6 +6,7 @@ body {
 }
 header {
   background: #4CAF50;
+  background-image: url('https://i.imgur.com/J7k8bG4.jpg');
   color: white;
   text-align: center;
   padding: 1rem;
